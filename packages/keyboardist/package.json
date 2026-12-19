@@ -59,16 +59,16 @@
     "check:publish": "publint && attw --pack . --profile esm-only && node --input-type=module -e \"import{readFileSync}from'node:fs';const react=readFileSync('dist/react/index.js','utf8');const core=readFileSync('dist/index.js','utf8');if(!react.startsWith('\\\"use client\\\"')&&!react.startsWith(\\\"'use client'\\\")){console.error('dist/react missing use client directive');process.exit(1)};if(core.includes('use client')){console.error('core entry must not carry use client');process.exit(1)}\""
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.5",
+    "@arethetypeswrong/cli": "^0.18.6",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "happy-dom": "^20.14.5",
-    "publint": "^0.3.24",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
-    "tsdown": "^0.23.0",
+    "publint": "^0.3.25",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsdown": "^0.23.10",
     "typescript": "^7.0.2",
     "vitest": "^4.1.11"
   }
